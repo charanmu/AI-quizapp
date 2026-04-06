@@ -1,0 +1,15 @@
+{
+  "name": "QuizAI — AI-Powered Quizzes",
+  "short_name": "QuizAI",
+  "description": "Kahoot-style AI quizzes on any topic with scoring, streaks, and leaderboards",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#160042",
+  "theme_color": "#862ebe",
+  "orientation": "portrait-primary",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ],
+  "categories": ["education", "games", "entertainment"]
+}
